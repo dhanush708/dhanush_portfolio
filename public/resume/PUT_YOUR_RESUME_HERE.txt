@@ -1,0 +1,25 @@
+PUT YOUR RESUME HERE
+====================
+
+1. Export your resume as a PDF.
+2. Copy it into this folder (public/resume/).
+3. Rename it exactly to:
+
+       Dhanush_A_Resume.pdf
+
+   (Capital D, capital A, capital R, underscores, lowercase .pdf)
+
+Every "Resume" button on the website (header, home page, about page,
+footer and the Ctrl+K command menu) opens /resume/Dhanush_A_Resume.pdf
+in a new tab. Until the file exists, the site shows a friendly
+"resume not uploaded yet" page instead of a broken link.
+
+To replace it later, just overwrite the file with the same name.
+You can delete this note once the PDF is in place - it is not linked anywhere.
+
+Resume tips for engineering roles (keep it to ONE page):
+- Lead with projects that have proof: tests, metrics, links (ALOY, VisionVault,
+  KhataLens, Energy Resilience, PatchPilot).
+- One line per bullet: what you built + how + measurable result.
+- Put GitHub, LinkedIn and this portfolio URL in the header.
+- Label team projects and documented/self-reported metrics honestly.

@@ -1,0 +1,11 @@
+{
+  "description": "Explore Dhanush A.’s engineering portfolio, featuring AI systems, software projects, interactive case studies, and experience for recruiters and collaborators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  },
+  "title": "Dhanush A. — Engineering Portfolio"
+}
